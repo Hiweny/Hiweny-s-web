@@ -17,10 +17,6 @@ live: https://hiweny.github.io/collection/
 
 打开页面，把刷到的图集链接、散落各处的图片 URL 丢进去，它们就被整齐地收进一个本地小仓库，随时翻看、搜索、预览，还能一边看图一边听随机音乐。整个项目只有一个 `index.html`，直接丢到 GitHub Pages 就能跑。
 
-## 界面预览
-
-![Collection 雪线之上 界面](https://s41.ax1x.com/2026/09/03/pnkQi1H.png)
-
 ## 为什么会有它
 
 ### 起点：一个攒图癖的烦恼
@@ -198,10 +194,6 @@ https://ana.imgcloud.uk/?url=https://example.com/a.jpg
 > **I don't collect the image files — I collect their addresses (URLs) on the internet.**
 
 Drop in an album link or any scattered image URL, and it gets neatly filed into a local archive you can browse, search and preview — with random music playing in the background. The whole project is a single `index.html` that runs straight from GitHub Pages.
-
-## Screenshot
-
-![Collection UI](https://s41.ax1x.com/2026/09/03/pnkQi1H.png)
 
 ## Why I built it
 

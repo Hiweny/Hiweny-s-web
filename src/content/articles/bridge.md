@@ -77,7 +77,7 @@ DeepSeek 官网后来把几个模式统一了，输入区本身就能收图片�
 
 ## 三步就能用起来
 
-1. **下载 APK**：到 [Release 页面](https://github.com/Hiweny/deepbridge/releases/latest) 下载最新版，也就几百 KB；
+1. **下载 APK**：[点这里直接下载最新版](https://github.com/Hiweny/deepbridge/releases/latest/download/deepbridge.apk)（固定链接，始终指向最新版），也可以到 [Release 页面](https://github.com/Hiweny/deepbridge/releases/latest) 查看更新日志——安装包也就几百 KB；
 2. **登录 + 扫码**：在应用里登录 DeepSeek 官网账号，再用微信扫码绑定 ClawBot，只需这一次；
 3. **挂后台即可**：允许它后台运行、顺手关掉电池优化，然后回到微信直接对话，文字、图片、文件都能发。
 
@@ -141,7 +141,7 @@ This version also caught up on polish:
 
 ## Up and Running in Three Steps
 
-1. **Download the APK** of the latest build from the [Release page](https://github.com/Hiweny/deepbridge/releases/latest) — a few hundred KB;
+1. **Download the APK**: [grab the latest build directly](https://github.com/Hiweny/deepbridge/releases/latest/download/deepbridge.apk) (a fixed link that always points to the newest release), or visit the [Release page](https://github.com/Hiweny/deepbridge/releases/latest) for the changelog — a few hundred KB;
 2. **Sign in & scan:** log into your DeepSeek web account in the app, then bind the ClawBot by scanning its QR with WeChat — just once;
 3. **Leave it in the background**, allow background activity and disable battery optimization, then chat in WeChat — text, images and files all work.
 

@@ -12,6 +12,8 @@ import rehypeHighlight from 'rehype-highlight';
 import rehypeSlug from 'rehype-slug';
 import Magnet from '../components/reactbits/Animations/Magnet/Magnet';
 import StarBorder from '../components/reactbits/Animations/StarBorder/StarBorder';
+import { BackToTop } from '../components/BackToTop';
+import { EyeIcon, VisitCounter } from '../components/VisitCounter';
 import { getArticleBySlug, resolveTitle, splitBody, type Locale } from '../content/articles';
 
 const GithubIcon = () => (
@@ -140,6 +142,18 @@ export const ArticleDetailPage = () => {
               #{tag}
             </span>
           ))}
+          <VisitCounter counterKey={`article-${article.slug}`}>
+            {(count) => (
+              <span
+                className="inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs text-muted"
+                title={t('article.views')}
+              >
+                <EyeIcon size={13} />
+                <span>{t('article.views')}</span>
+                <span className="tabular-nums text-text/80">{count.toLocaleString()}</span>
+              </span>
+            )}
+          </VisitCounter>
         </div>
         <h1 className="bg-accent-gradient bg-clip-text text-[clamp(2.2rem,6vw,3.4rem)] font-bold leading-[1.1] tracking-tight text-transparent">
           {resolveTitle(article, locale)}
@@ -212,6 +226,9 @@ export const ArticleDetailPage = () => {
           </ReactMarkdown>
         </div>
       </section>
+
+      {/* Back-to-top: appears only while the user scrolls back upward */}
+      <BackToTop key={slug} />
     </article>
   );
 };

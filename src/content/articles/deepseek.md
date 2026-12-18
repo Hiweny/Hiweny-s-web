@@ -6,7 +6,7 @@ tags: ["DeepSeek", "油猴脚本", "Tampermonkey", "美化", "Android"]
 excerpt: "DeepSeek 是我 AI 探索之旅的起点。我用一个油猴脚本给它做了全面美化与功能增强，还顺手打包成了安卓 App——从想法到成品的全过程。"
 excerpt_en: "DeepSeek was where my AI journey began. I gave it a full makeover with a Tampermonkey userscript and even wrapped it into an Android app."
 github: https://raw.githubusercontent.com/Hiweny/deepseek-enhance/main/deepseek-enhance.user.js
-live: https://github.com/Hiweny/deepseek-enhance/releases/tag/v8.3.6
+live: https://github.com/Hiweny/deepseek-enhance/releases/latest
 ---
 
 ## 目录
@@ -138,12 +138,12 @@ DeepSeek 的上下文是有长度上限的。脚本会统计当前会话（**包
 - **系统级分享联动**：在任何 App 里选中一段文字 → 分享 → 选 DeepSleep，文字会自动填进输入框，类似官方的「问 DeepSeek」；
 - 脚本在**页面任何代码执行之前**就注入完成，保证增强效果不闪、不丢。
 
-下载地址（GitHub Release）：
+下载地址（GitHub Release，固定链接，始终指向最新版）：
 
-> <https://github.com/Hiweny/deepseek-enhance/releases/download/v8.3.6/DeepSleep-v8.3.6.apk>
+> <https://github.com/Hiweny/deepseek-enhance/releases/latest/download/DeepSleep.apk>
 >
 > 下载不稳定就走镜像：
-> <https://ghproxy.net/https://github.com/Hiweny/deepseek-enhance/releases/download/v8.3.6/DeepSleep-v8.3.6.apk>
+> <https://ghproxy.net/https://github.com/Hiweny/deepseek-enhance/releases/latest/download/DeepSleep.apk>
 
 项目源码和完整文档都在仓库里：<https://github.com/Hiweny/deepseek-enhance>，欢迎试试，也欢迎提 Issue。
 

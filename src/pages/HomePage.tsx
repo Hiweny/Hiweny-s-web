@@ -4,6 +4,7 @@ import { HeroSection } from '../components/sections/HeroSection';
 import { AboutSection } from '../components/sections/AboutSection';
 import { ArticlesSection } from '../components/sections/ArticlesSection';
 import { ContactSection } from '../components/sections/ContactSection';
+import { Footer } from '../components/layout/Footer';
 
 export const HomePage = () => {
   const { hash } = useLocation();
@@ -37,6 +38,7 @@ export const HomePage = () => {
       <AboutSection />
       <ArticlesSection />
       <ContactSection />
+      <Footer />
     </>
   );
 };

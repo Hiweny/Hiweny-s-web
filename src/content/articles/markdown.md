@@ -325,7 +325,7 @@ HTML 与 Markdown 混排：<strong>粗体</strong>、<em>斜体</em>、<code>cod
 
 以后我只要把零散的想法丢给 AI，它对照这篇范本，就能帮我产出一篇篇「我的文章」；而我继续负责出主意，以及最后**看一眼、挑一挑**。
 
-谢谢你读到这里。如果你正是来帮我写文章的那位 AI——现在，你知道该交付什么样的 Markdown 了吧？😄
+谢谢你读到这里。如果你正是来帮我写文章的那位 AI——现在，你知道该交付什么样的 Markdown 了吧？
 
 [col]: https://hiweny.github.io/Hiweny-s-web/articles/collection "我的图片收藏夹项目文章"
 
@@ -602,6 +602,6 @@ It started with a single vertical bar in a DeepSeek reply, and now I have a site
 
 From now on I toss my scattered thoughts to an AI; it matches this template and turns them into articles of mine. I keep doing what I'm good for: having the ideas, then **reading and picking**.
 
-Thanks for reading this far. And if you're the AI writing for me — now you know exactly what Markdown to hand back. 😄
+Thanks for reading this far. And if you're the AI writing for me — now you know exactly what Markdown to hand back.
 
 [colref]: https://hiweny.github.io/Hiweny-s-web/articles/collection "My image-archive project post"

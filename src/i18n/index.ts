@@ -26,7 +26,9 @@ const resources = {
         github: '查看源码',
         liveDemo: '在线 Demo',
         typeProject: '项目',
-        typeNote: '随笔'
+        typeNote: '随笔',
+        views: '阅读',
+        backToTop: '回到顶部'
       },
       project: {
         viewDetails: '查看详情',
@@ -65,7 +67,10 @@ const resources = {
         bg: '切换背景',
         top: '回到顶部'
       },
-      footer: 'Built with ♥ & code'
+      footer: {
+        text: 'Built with ♥ & code',
+        visits: '访问量'
+      }
     }
   },
   en: {
@@ -92,7 +97,9 @@ const resources = {
         github: 'View on GitHub',
         liveDemo: 'Live Demo',
         typeProject: 'Project',
-        typeNote: 'Note'
+        typeNote: 'Note',
+        views: 'Views',
+        backToTop: 'Back to top'
       },
       project: {
         viewDetails: 'View Details',
@@ -131,7 +138,10 @@ const resources = {
         bg: 'Switch background',
         top: 'Back to top'
       },
-      footer: 'Built with ♥ & code'
+      footer: {
+        text: 'Built with ♥ & code',
+        visits: 'Visits'
+      }
     }
   }
 };

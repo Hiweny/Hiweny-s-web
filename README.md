@@ -117,6 +117,34 @@ live: https://hiweny.github.io/Hiweny-s-web
 | 主题颜色 | [`src/styles/globals.css`](src/styles/globals.css) 的 CSS 变量 |
 | 站点图标 favicon | [`public/favicon.svg`](public/favicon.svg) |
 | 主页 3D 卡片轮换图 | 见下方「如何更换主页 3D 卡片（Lanyard）的轮换图片」一节 |
+| 访问量统计 | 见下方「访问量统计」一节 |
+| 文章里的 APK 固定下载链接 | 见下方「博客里的固定下载链接」一节 |
+
+---
+
+## 访问量统计
+
+主页最底部（页脚）显示**站点总访问量**，文章页标题下方的标签栏显示**该文章的阅读量**。
+
+- GitHub Pages 是纯静态托管，没法自己计数，所以数据来自免费的公共计数 API [Abacus](https://abacus.jasoncameron.dev/)（支持 CORS、无需注册）。
+- 代码在 [`src/lib/visitCounter.ts`](src/lib/visitCounter.ts) + [`src/components/VisitCounter.tsx`](src/components/VisitCounter.tsx)。命名空间固定为 `hiweny.github.io`：
+  - 站点总访问量 key：`site-visits`（主页页脚 [`src/components/layout/Footer.tsx`](src/components/layout/Footer.tsx)）
+  - 每篇文章 key：`article-<slug>`（如 `article-bridge`，见 [`src/pages/ArticleDetailPage.tsx`](src/pages/ArticleDetailPage.tsx)）
+- 每次整页加载对同一个 key 只计一次（SPA 内来回跳转不会重复计数）；计数服务不可用时对应徽标会静默隐藏，不影响页面其他内容。
+
+---
+
+## 博客里的固定下载链接
+
+文章里引用 APK 时请统一用**固定下载链接**，它永远指向最新一版 Release，不要写带版本号的地址：
+
+| 项目 | 固定下载链接 |
+|---|---|
+| DeepBridge | <https://github.com/Hiweny/deepbridge/releases/latest/download/deepbridge.apk> |
+| DeepSleep（deepseek-enhance） | <https://github.com/Hiweny/deepseek-enhance/releases/latest/download/DeepSleep.apk> |
+
+- **DeepBridge**：构建产物是带版本号的 `deepbridge-<tag>.apk`，所以仓库里额外加了一个独立的小工作流 `.github/workflows/fixed-apk-link.yml`，每次发新 tag 时自动在同一 Release 上补一份固定名为 `deepbridge.apk` 的副本（不改动原有构建流程）。
+- **DeepSleep**：Release 资产本身就是固定名 `DeepSleep.apk`，`releases/latest/download/DeepSleep.apk` 直接可用。
 
 ---
 
